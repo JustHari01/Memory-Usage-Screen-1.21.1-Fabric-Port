@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "memoryusagescreen",
+  "version": "${version}",
+  "name": "Memory Usage Screen (UNOFFICIAL)",
+  "description": "Displays JVM memory usage on loading screens and in the HUD.",
+  "authors": [
+    "MORIMORI0317"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Memory-Usage-Screen-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Memory-Usage-Screen-1.21.1-Fabric-Port/issues"
+  },
+  "license": "LGPL-3.0-only",
+  "icon": "assets/memoryusagescreen/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.morimori0317.mus.fabric.MemoryUsageScreenFabric"
+    ],
+    "modmenu": [
+      "net.morimori0317.mus.fabric.integration.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "memoryusagescreen-common.mixins.json",
+    "memoryusagescreen.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  },
+  "suggests": {
+    "cloth-config": "*",
+    "modmenu": "*"
+  }
+}
